@@ -96,3 +96,78 @@ footer h3 {
 footer a {
   color: #ffffff;
 }
+/* 6. HOMEPAGE HERO */
+.home-hero {
+  position: relative;
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 1rem;
+  background-color: var(--gl-brown);
+  background-image: url("images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Dark layer over the photo so the white text is readable */
+.home-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.home-hero .hero-content {
+  position: relative;
+}
+
+.home-hero h1 {
+  color: #ffffff;
+  font-size: clamp(2.75rem, 7vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.home-hero p {
+  color: #ffffff;
+  font-size: 1.15rem;
+  margin-bottom: 2rem;
+}
+
+/* Restaurant buttons: see-through glass look with a colored underline */
+.btn-restaurant {
+  display: inline-block;
+  min-width: 220px;
+  padding: 0.9rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  font-family: "Nunito Sans", Arial, sans-serif;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.btn-restaurant span {
+  padding-bottom: 0.3rem;
+  border-bottom: 3px solid;
+}
+
+.btn-restaurant.blu span { border-color: var(--gl-blu); }
+.btn-restaurant.library span { border-color: var(--gl-library); }
+
+.btn-restaurant.blu:hover,
+.btn-restaurant.blu:focus-visible { background: var(--gl-blu); color: #ffffff; }
+
+.btn-restaurant.library:hover,
+.btn-restaurant.library:focus-visible { background: var(--gl-library); color: #ffffff; }
+
+@media (max-width: 576px) {
+  .home-hero { min-height: 520px; }
+  .btn-restaurant { width: 100%; }
+}
