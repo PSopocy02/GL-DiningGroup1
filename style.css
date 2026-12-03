@@ -1,4 +1,4 @@
-﻿/* GL Dining - custom styles (on top of Bootstrap)
+/* GL Dining - custom styles (on top of Bootstrap)
    Colors and fonts come from our Figma style guide*/
 
 /* 1. DESIGN SYSTEM */
@@ -170,4 +170,111 @@ footer a {
 @media (max-width: 576px) {
   .home-hero { min-height: 520px; }
   .btn-restaurant { width: 100%; }
+}
+
+/* 7. CATERING PAGE */
+.catering-page .catering-hero {
+  background-color: var(--gl-brown);
+  color: var(--gl-cream);
+  padding: clamp(4rem, 9vw, 7rem) 1rem;
+}
+
+.catering-page .catering-hero h1 {
+  color: var(--gl-offwhite);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  margin: 0.75rem 0 1rem;
+}
+
+.catering-page .catering-hero p {
+  font-size: 1.15rem;
+  margin-bottom: 2rem;
+}
+
+.catering-page .catering-eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  margin-bottom: 0.75rem;
+}
+
+.catering-page .catering-section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.catering-page .catering-card,
+.catering-page .catering-form {
+  background-color: var(--gl-offwhite);
+  border: 1px solid #ded5ca;
+  border-radius: 12px;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  box-shadow: 0 4px 16px rgba(46, 36, 32, 0.06);
+}
+
+.catering-page .catering-card {
+  border-top: 4px solid var(--gl-brown);
+}
+
+.catering-page .catering-card h3,
+.catering-page .catering-form h3 {
+  font-size: 1.35rem;
+}
+
+.catering-page .catering-card p {
+  margin-bottom: 0;
+}
+
+.catering-page .catering-inquiry {
+  background-color: var(--gl-offwhite);
+  border-top: 1px solid #ded5ca;
+}
+
+.catering-page .form-label {
+  color: var(--gl-brown);
+  font-weight: 600;
+}
+
+.catering-page .form-control,
+.catering-page .form-select {
+  border-color: #a89d93;
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.catering-page .form-control:focus,
+.catering-page .form-select:focus {
+  border-color: var(--gl-brown);
+  box-shadow: 0 0 0 0.2rem rgba(46, 36, 32, 0.15);
+}
+
+.catering-page .catering-submit {
+  background-color: var(--gl-brown);
+  color: var(--gl-offwhite);
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.8rem;
+}
+
+.catering-page .catering-submit:hover,
+.catering-page .catering-submit:focus-visible {
+  background-color: #493a32;
+  color: var(--gl-offwhite);
+}
+
+.catering-page .catering-feedback {
+  color: var(--gl-brown);
+  background-color: var(--gl-cream);
+  border-radius: 8px;
+  padding: 1rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 576px) {
+  .catering-page .catering-section {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
 }
