@@ -37,7 +37,7 @@
             </li>
             <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
             <li class="nav-item"><a class="nav-link" href="hiring.html">Hiring</a></li>
-            <li class="nav-item"><a class="nav-link" href="catering.html">Catering</a></li>
+            <li class="nav-item"><a class="nav-link" href="catering.html" aria-current="page">Catering</a></li>
             <li class="nav-item dropdown">
               <button class="btn btn-call dropdown-toggle px-4" type="button" data-bs-toggle="dropdown" aria-expanded="false">Call</button>
               <ul class="dropdown-menu dropdown-menu-end">
@@ -52,9 +52,106 @@
   </header>
 
   <!-- ===== PAGE CONTENT ===== -->
-  <main>
-<section class="hero hero-gl"><div class="container hero-inner"><span class="eyebrow">CATERING</span><h1>Bring everyone to the table.</h1><p>Tell us about your gathering and let's start the conversation.</p><a class="btn btn-light" href="#inquiry">Start an inquiry</a></div></section><section class="section container"><span class="eyebrow dark">YOUR OCCASION</span><h2>Something worth celebrating</h2><div class="row g-3 mt-2"><div class="col-md-4"><div class="mini-card"><h3>Office gatherings</h3><p>Bring your team together over a shared meal.</p></div></div><div class="col-md-4"><div class="mini-card"><h3>Family celebrations</h3><p>Make time for birthdays, milestones, and reunions.</p></div></div><div class="col-md-4"><div class="mini-card"><h3>Group occasions</h3><p>Share your plans and ask about available options.</p></div></div></div></section><section class="section section-soft" id="inquiry"><div class="container inquiry-wrap"><div><span class="eyebrow dark">GET IN TOUCH</span><h2>Tell us a little more</h2><p>This is a sample inquiry form for the website design. It does not submit information to GL Dining until your team connects a real form service or backend.</p><p>For now, you can contact the restaurants by phone using the links in the footer.</p></div><form class="inquiry-form" data-demo-form><div class="row g-3"><div class="col-md-6"><label for="fullName" class="form-label">Full name</label><input id="fullName" name="name" class="form-control" required></div><div class="col-md-6"><label for="email" class="form-label">Email</label><input id="email" name="email" type="email" class="form-control" required></div><div class="col-12"><label for="restaurant" class="form-label">Restaurant</label><select id="restaurant" name="restaurant" class="form-select" required><option value="">Select a location</option><option>blu</option><option>The Library</option><option>Not sure yet</option></select></div><div class="col-12"><label for="details" class="form-label">Your message</label><textarea id="details" name="message" rows="4" class="form-control" required></textarea></div><div class="col-12"><button type="submit" class="btn btn-dark">Preview inquiry</button><p class="form-feedback mt-3 mb-0" aria-live="polite"></p></div></div></form></div></section>
-</main>
+  <main class="catering-page">
+    <!-- Catering hero -->
+    <section class="catering-hero text-center">
+      <div class="container">
+        <span class="catering-eyebrow">GL DINING &middot; CATERING</span>
+        <h1>Bring everyone to the table.</h1>
+        <p>Good food, good company, and a reason to celebrate.</p>
+        <a class="btn btn-call px-4 py-3" href="#inquiry">Start an inquiry</a>
+      </div>
+    </section>
+
+    <!-- Types of gatherings -->
+    <section class="container catering-section" aria-labelledby="occasions-heading">
+      <div class="text-center mb-4">
+        <span class="catering-eyebrow">YOUR OCCASION</span>
+        <h2 id="occasions-heading">Something worth celebrating</h2>
+        <p>Tell us what you have in mind for your next gathering.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <article class="catering-card h-100">
+            <h3>Office gatherings</h3>
+            <p>Bring your team together over a shared meal.</p>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="catering-card h-100">
+            <h3>Family celebrations</h3>
+            <p>Make time for birthdays, milestones, and reunions.</p>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="catering-card h-100">
+            <h3>Group occasions</h3>
+            <p>Share your plans and ask about available options.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catering inquiry -->
+    <section class="catering-section catering-inquiry" id="inquiry" aria-labelledby="inquiry-heading">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <span class="catering-eyebrow">GET IN TOUCH</span>
+            <h2 id="inquiry-heading">Let's plan your gathering.</h2>
+            <p>Share a few details about your occasion, preferred restaurant, and group size.</p>
+            <p>To discuss catering availability directly, give one of our restaurants a call.</p>
+            <div class="d-flex flex-column align-items-start gap-3 mt-4">
+              <a class="btn btn-blu px-4" href="tel:+14053604258">Call blu &middot; (405) 360-4258</a>
+              <a class="btn btn-library px-4" href="tel:+14053667465">Call The Library &middot; (405) 366-7465</a>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <form class="catering-form" id="cateringForm">
+              <h3>Catering inquiry</h3>
+              <p class="small" id="demoNotice">Preview only. This form does not send information to GL Dining. All fields are required except the event date.</p>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label">Full name</label>
+                  <input id="fullName" name="name" class="form-control" autocomplete="name" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input id="email" name="email" type="email" class="form-control" autocomplete="email" required>
+                </div>
+                <div class="col-12">
+                  <label for="restaurant" class="form-label">Preferred restaurant</label>
+                  <select id="restaurant" name="restaurant" class="form-select" required>
+                    <option value="">Select a location</option>
+                    <option>blu</option>
+                    <option>The Library</option>
+                    <option>Not sure yet</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="eventDate" class="form-label">Event date (optional)</label>
+                  <input id="eventDate" name="date" type="date" class="form-control">
+                </div>
+                <div class="col-md-6">
+                  <label for="guestCount" class="form-label">Estimated guests</label>
+                  <input id="guestCount" name="guests" type="number" min="1" step="1" class="form-control" required>
+                </div>
+                <div class="col-12">
+                  <label for="details" class="form-label">Tell us about your event</label>
+                  <textarea id="details" name="message" rows="4" class="form-control" placeholder="Occasion, food preferences, or special requests" required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn catering-submit w-100" aria-describedby="demoNotice" disabled>Preview inquiry</button>
+                  <noscript><p class="small mt-2">Enable JavaScript to preview your inquiry.</p></noscript>
+                  <p class="catering-feedback mt-3 mb-0" role="status" hidden></p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- ===== FOOTER ===== -->
   <footer class="pt-5 pb-3">
