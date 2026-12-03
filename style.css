@@ -278,56 +278,37 @@ footer a {
     padding-bottom: 2.5rem;
   }
 }
-}
 
 
-/* ===== 7. HIRING PAGE ===== */
 
-/* Hero section */
-.hiring-hero {
-    position: relative;
-    min-height: 300px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 3rem 1rem;
+/* ===== 8. HIRING PAGE ===== */
+
+/* Hiring Page Header */
+.hiring-page-hero {
     background-color: var(--gl-brown);
-    background-image: url("images/hero.jpg");
-    background-size: cover;
-    background-position: center;
+    color: var(--gl-cream);
+    padding: clamp(4rem, 9vw, 7rem) 1rem;
 }
 
-    /* Dark overlay */
-    .hiring-hero::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: rgba(0, 0, 0, 0.45);
-    }
-
-.hiring-hero-content {
-    position: relative;
-    z-index: 1;
-}
-
-    .hiring-hero-content p {
-        color: #ffffff;
-        font-size: 0.8rem;
-        letter-spacing: 0.2rem;
-    }
-
-    .hiring-hero-content h1 {
-        color: #ffffff;
+    .hiring-page-hero h1 {
+        color: var(--gl-offwhite);
         font-size: clamp(2.5rem, 6vw, 4rem);
         font-weight: 800;
+        margin: 0.75rem 0 1rem;
     }
 
-    .hiring-hero-content h3 {
-        color: #ffffff;
-        font-size: 1.2rem;
-        font-weight: 400;
+    .hiring-page-hero p {
+        font-size: 1.15rem;
+        margin-bottom: 0;
     }
+
+.hiring-eyebrow {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    margin-bottom: 0.75rem;
+}
 
 /* Main content */
 .hiring-container {

@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\peytonsopocy\\source\\repos\\PSopocy02\\GL-Dining\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\peytonsopocy\\source\\repos\\PSopocy02\\GL-Dining\\Pages\\hiring.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\hiring.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\peytonsopocy\\source\\repos\\PSopocy02\\GL-Dining\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\peytonsopocy\\source\\repos\\PSopocy02\\GL-Dining\\Pages\\hiring.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pages\\hiring.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,26 +34,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "style.css",
               "DocumentMoniker": "C:\\Users\\peytonsopocy\\source\\repos\\PSopocy02\\GL-Dining\\style.css",
               "RelativeDocumentMoniker": "style.css",
               "ToolTip": "C:\\Users\\peytonsopocy\\source\\repos\\PSopocy02\\GL-Dining\\style.css",
               "RelativeToolTip": "style.css",
-              "ViewState": "AgIAABUAAAAAlpmZmRklwBYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAP8AAAAA/////78twBgBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-12-03T18:13:48.755Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "hiring.html",
               "DocumentMoniker": "C:\\Users\\peytonsopocy\\source\\repos\\PSopocy02\\GL-Dining\\Pages\\hiring.html",
               "RelativeDocumentMoniker": "Pages\\hiring.html",
               "ToolTip": "C:\\Users\\peytonsopocy\\source\\repos\\PSopocy02\\GL-Dining\\Pages\\hiring.html",
               "RelativeToolTip": "Pages\\hiring.html",
-              "ViewState": "AgIAACQAAAAAAAAAAAAiwEAAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAACwAAAAASGZmZuYtwEEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
               "WhenOpened": "2026-12-03T18:06:50.932Z",
               "EditorCaption": ""
