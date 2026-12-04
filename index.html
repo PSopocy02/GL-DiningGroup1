@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GL Dining | blu & The Library</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Fonts from our style guide -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <!-- Our custom styles (must come AFTER Bootstrap) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark gl-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">GL</a>
+
+        <!-- Hamburger button (shows on phones) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Menu</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="Pages/blu.html">blu</a></li>
+                <li><a class="dropdown-item" href="Pages/library.html">The Library</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="Pages/events.html">Events</a></li>
+            <li class="nav-item"><a class="nav-link" href="Pages/hiring.html">Hiring</a></li>
+            <li class="nav-item"><a class="nav-link" href="Pages/catering.html">Catering</a></li>
+            <li class="nav-item dropdown">
+              <button class="btn btn-call dropdown-toggle px-4" type="button" data-bs-toggle="dropdown" aria-expanded="false">Call</button>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="tel:+14053604258">blu &middot; (405) 360-4258</a></li>
+                <li><a class="dropdown-item" href="tel:+14053667465">The Library &middot; (405) 366-7465</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== PAGE CONTENT ===== -->
+  <main>
+    <section class="home-hero">
+      <div class="hero-content">
+<p>Welcome to the Good Life!</p>
+        <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+          <a class="btn-restaurant blu" href="Pages/blu.html"><span>blu</span></a>
+          <a class="btn-restaurant library" href="Pages/library.html"><span>The Library</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h3>GL</h3>
+          <p>Locally owned neighborhood restaurants in Norman, Oklahoma.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h3>blu</h3>
+          <p>201 S Crawford Ave, Norman, OK 73069</p>
+          <p>Mon&ndash;Fri &middot; 11am&ndash;midnight<br>Sat&ndash;Sun &middot; 10am&ndash;midnight<br>Brunch &middot; from 10am</p>
+          <p>Happy hour &middot; 3&ndash;6pm<br>&frac12;-price pizzas with a drink purchase</p>
+          <p><a href="tel:+14053604258">(405) 360-4258</a></p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h3>The Library</h3>
+          <p>607 W Boyd St, Norman, OK 73069</p>
+          <p>Mon&ndash;Thu &middot; 11am&ndash;midnight<br>Fri &middot; 11am&ndash;2am<br>Sat &middot; 10am&ndash;2am<br>Sun &middot; 10am&ndash;midnight</p>
+          <p>Happy hour &middot; 3&ndash;6pm<br>&frac12;-price pizzas with a drink purchase<br>$2 off all drafts</p>
+          <p><a href="tel:+14053667465">(405) 366-7465</a></p>
+        </div>
+      </div>
+      <div class="d-flex justify-content-between border-top border-secondary pt-3 mt-4">
+        <p class="mb-0">&copy; 2026 GL Dining</p>
+        <p class="mb-0">Privacy &middot; Accessibility</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (makes the hamburger and dropdowns work) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

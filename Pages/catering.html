@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catering | GL Dining</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Fonts from our style guide -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <!-- Our custom styles (must come AFTER Bootstrap) -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark gl-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html">GL</a>
+
+        <!-- Hamburger button (shows on phones) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Menu</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="blu.html">blu</a></li>
+                <li><a class="dropdown-item" href="library.html">The Library</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+            <li class="nav-item"><a class="nav-link" href="hiring.html">Hiring</a></li>
+            <li class="nav-item"><a class="nav-link" href="catering.html" aria-current="page">Catering</a></li>
+            <li class="nav-item dropdown">
+              <button class="btn btn-call dropdown-toggle px-4" type="button" data-bs-toggle="dropdown" aria-expanded="false">Call</button>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="tel:+14053604258">blu &middot; (405) 360-4258</a></li>
+                <li><a class="dropdown-item" href="tel:+14053667465">The Library &middot; (405) 366-7465</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== PAGE CONTENT ===== -->
+  <main class="catering-page">
+    <!-- Catering hero -->
+    <section class="catering-hero text-center">
+      <div class="container">
+        <span class="catering-eyebrow">GL DINING &middot; CATERING</span>
+        <h1>Bring everyone to the table.</h1>
+        <p>Good food, good company, and a reason to celebrate.</p>
+        <a class="btn btn-call px-4 py-3" href="#inquiry">Start an inquiry</a>
+      </div>
+    </section>
+
+    <!-- Types of gatherings -->
+    <section class="container catering-section" aria-labelledby="occasions-heading">
+      <div class="text-center mb-4">
+        <span class="catering-eyebrow">YOUR OCCASION</span>
+        <h2 id="occasions-heading">Something worth celebrating</h2>
+        <p>Tell us what you have in mind for your next gathering.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <article class="catering-card h-100">
+            <h3>Office gatherings</h3>
+            <p>Bring your team together over a shared meal.</p>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="catering-card h-100">
+            <h3>Family celebrations</h3>
+            <p>Make time for birthdays, milestones, and reunions.</p>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="catering-card h-100">
+            <h3>Group occasions</h3>
+            <p>Share your plans and ask about available options.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catering inquiry -->
+    <section class="catering-section catering-inquiry" id="inquiry" aria-labelledby="inquiry-heading">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <span class="catering-eyebrow">GET IN TOUCH</span>
+            <h2 id="inquiry-heading">Let's plan your gathering.</h2>
+            <p>Share a few details about your occasion, preferred restaurant, and group size.</p>
+            <p>To discuss catering availability directly, give one of our restaurants a call.</p>
+            <div class="d-flex flex-column align-items-start gap-3 mt-4">
+              <a class="btn btn-blu px-4" href="tel:+14053604258">Call blu &middot; (405) 360-4258</a>
+              <a class="btn btn-library px-4" href="tel:+14053667465">Call The Library &middot; (405) 366-7465</a>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <form class="catering-form" id="cateringForm">
+              <h3>Catering inquiry</h3>
+              <p class="small" id="demoNotice">Preview only. This form does not send information to GL Dining. All fields are required except the event date.</p>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label">Full name</label>
+                  <input id="fullName" name="name" class="form-control" autocomplete="name" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input id="email" name="email" type="email" class="form-control" autocomplete="email" required>
+                </div>
+                <div class="col-12">
+                  <label for="restaurant" class="form-label">Preferred restaurant</label>
+                  <select id="restaurant" name="restaurant" class="form-select" required>
+                    <option value="">Select a location</option>
+                    <option>blu</option>
+                    <option>The Library</option>
+                    <option>Not sure yet</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="eventDate" class="form-label">Event date (optional)</label>
+                  <input id="eventDate" name="date" type="date" class="form-control">
+                </div>
+                <div class="col-md-6">
+                  <label for="guestCount" class="form-label">Estimated guests</label>
+                  <input id="guestCount" name="guests" type="number" min="1" step="1" class="form-control" required>
+                </div>
+                <div class="col-12">
+                  <label for="details" class="form-label">Tell us about your event</label>
+                  <textarea id="details" name="message" rows="4" class="form-control" placeholder="Occasion, food preferences, or special requests" required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn catering-submit w-100" aria-describedby="demoNotice" disabled>Preview inquiry</button>
+                  <noscript><p class="small mt-2">Enable JavaScript to preview your inquiry.</p></noscript>
+                  <p class="catering-feedback mt-3 mb-0" role="status" hidden></p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h3>GL</h3>
+          <p>Locally owned neighborhood restaurants in Norman, Oklahoma.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h3>blu</h3>
+          <p>201 S Crawford Ave, Norman, OK 73069</p>
+          <p>Mon&ndash;Fri &middot; 11am&ndash;midnight<br>Sat&ndash;Sun &middot; 10am&ndash;midnight<br>Brunch &middot; from 10am</p>
+          <p>Happy hour &middot; 3&ndash;6pm<br>&frac12;-price pizzas with a drink purchase</p>
+          <p><a href="tel:+14053604258">(405) 360-4258</a></p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h3>The Library</h3>
+          <p>607 W Boyd St, Norman, OK 73069</p>
+          <p>Mon&ndash;Thu &middot; 11am&ndash;midnight<br>Fri &middot; 11am&ndash;2am<br>Sat &middot; 10am&ndash;2am<br>Sun &middot; 10am&ndash;midnight</p>
+          <p>Happy hour &middot; 3&ndash;6pm<br>&frac12;-price pizzas with a drink purchase<br>$2 off all drafts</p>
+          <p><a href="tel:+14053667465">(405) 366-7465</a></p>
+        </div>
+      </div>
+      <div class="d-flex justify-content-between border-top border-secondary pt-3 mt-4">
+        <p class="mb-0">&copy; 2026 GL Dining</p>
+        <p class="mb-0">Privacy &middot; Accessibility</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (makes the hamburger and dropdowns work) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../script.js"></script>
+</body>
+</html>
