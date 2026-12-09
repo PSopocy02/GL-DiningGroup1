@@ -7,7 +7,6 @@
   --gl-cream: #FBF6EE;     /* page background */
   --gl-offwhite: #FFFDFA;  /* forms and content sections */
   --gl-gray: #666666;      /* body text */
-  --gl-blu: #3677BA;       /* blu accent */
   --gl-library: #5F0519;   /* The Library accent */
 }
 
@@ -345,67 +344,19 @@ footer a {
     font-weight: 700;
 }
 
-/* Application form */
-.application-section {
-    margin-top: 3rem;
+/* Hiring Page Google Form*/
+.google-form-container {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    background: white;
 }
 
-    .application-section .form-label {
-        color: var(--gl-brown);
-        font-weight: 600;
-        font-size: 0.9rem;
+    .google-form-container iframe {
+        width: 100%;
+        border: none;
     }
 
-    .application-section .form-control,
-    .application-section .form-select {
-        background-color: var(--gl-offwhite);
-        border: 1px solid #ded8d0;
-        border-radius: 4px;
-        padding: 0.65rem;
-    }
-
-        .application-section .form-control:focus,
-        .application-section .form-select:focus {
-            border-color: var(--gl-brown);
-            box-shadow: 0 0 0 0.15rem rgba(46, 36, 32, 0.15);
-        }
-
-/* Weekly availability */
-.availability-section {
-    background-color: #f0ede9;
-    border: 1px solid #ded8d0;
-    border-radius: 8px;
-    padding: 1.5rem;
-}
-
-    .availability-section h3 {
-        font-size: 1.15rem;
-        font-weight: 700;
-    }
-
-.availability-card {
-    height: 100%;
-    padding: 0.8rem;
-    background-color: var(--gl-offwhite);
-    border: 1px solid #ded8d0;
-    border-radius: 5px;
-}
-
-    .availability-card h4 {
-        color: var(--gl-brown);
-        font-size: 0.9rem;
-        font-weight: 700;
-        margin-bottom: 0.7rem;
-    }
-
-    .availability-card label {
-        font-size: 0.75rem;
-    }
-
-    .availability-card .form-control {
-        padding: 0.35rem;
-        font-size: 0.8rem;
-    }
 
 /* Submit button */
 .btn-apply {
