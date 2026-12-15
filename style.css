@@ -42,21 +42,21 @@ h3 {
     background-color: var(--gl-brown);
 }
 
-    .gl-navbar .navbar-brand {
-        font-family: "Nunito Sans", Arial, sans-serif;
-        font-weight: 800;
-        font-size: 1.75rem;
-    }
+.gl-navbar .navbar-brand {
+    font-family: "Nunito Sans", Arial, sans-serif;
+    font-weight: 800;
+    font-size: 1.75rem;
+}
 
-    .gl-navbar .nav-link {
-        color: #ffffff;
-        font-weight: 500;
-    }
+.gl-navbar .nav-link {
+    color: #ffffff;
+    font-weight: 500;
+}
 
-        .gl-navbar .nav-link:hover {
-            color: var(--gl-cream);
-            text-decoration: underline;
-        }
+.gl-navbar .nav-link:hover {
+    color: var(--gl-cream);
+    text-decoration: underline;
+}
 
 /* 4. BUTTONS */
 .btn-call {
@@ -66,20 +66,20 @@ h3 {
     border-radius: 8px;
 }
 
-    .btn-call:hover {
-        background-color: #ffffff;
-        color: var(--gl-brown);
-    }
+.btn-call:hover {
+    background-color: #ffffff;
+    color: var(--gl-brown);
+}
 
 .btn-library {
     background-color: var(--gl-library);
     color: #ffffff;
 }
 
-    .btn-library:hover {
-        filter: brightness(1.15);
-        color: #ffffff;
-    }
+.btn-library:hover {
+    filter: brightness(1.15);
+    color: #ffffff;
+}
 
 /* 5. FOOTER */
 footer {
@@ -88,14 +88,14 @@ footer {
     font-size: 0.85rem;
 }
 
-    footer h3 {
-        color: #ffffff;
-        font-size: 1.1rem;
-    }
+footer h3 {
+    color: #ffffff;
+    font-size: 1.1rem;
+}
 
-    footer a {
-        color: #ffffff;
-    }
+footer a {
+    color: #ffffff;
+}
 
 /* 6. HOMEPAGE HERO */
 .home-hero {
@@ -112,31 +112,31 @@ footer {
     background-position: center;
 }
 
-    /* The GL Dining hero image contains its own visual branding; no dark overlay. */
-    .home-hero::before {
-        content: none;
-    }
+/* The GL Dining hero image contains its own visual branding; no dark overlay. */
+.home-hero::before {
+    content: none;
+}
 
-    .home-hero .hero-content {
-        position: relative;
-        width: 100%;
-        z-index: 1;
-    }
+.home-hero .hero-content {
+    position: relative;
+    width: 100%;
+    z-index: 1;
+}
 
-    /* Preserve original GL DINING heading styling */
-    .home-hero h1 {
-        color: #ffffff;
-        font-size: clamp(2.75rem, 7vw, 4.5rem);
-        font-weight: 800;
-        letter-spacing: 0.02em;
-        margin-bottom: 0.5rem;
-    }
+/* Preserve original GL DINING heading styling */
+.home-hero h1 {
+    color: #ffffff;
+    font-size: clamp(2.75rem, 7vw, 4.5rem);
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    margin-bottom: 0.5rem;
+}
 
-    .home-hero p {
-        color: #ffffff;
-        font-size: 1.15rem;
-        margin-bottom: 2rem;
-    }
+.home-hero p {
+    color: #ffffff;
+    font-size: 1.15rem;
+    margin-bottom: 2rem;
+}
 
 /* The Library restaurant button */
 .btn-restaurant {
@@ -154,20 +154,20 @@ footer {
     transition: background 0.2s;
 }
 
-    .btn-restaurant span {
-        padding-bottom: 0.3rem;
-        border-bottom: 3px solid;
-    }
+.btn-restaurant span {
+    padding-bottom: 0.3rem;
+    border-bottom: 3px solid;
+}
 
-    .btn-restaurant.library span {
-        border-color: var(--gl-library);
-    }
+.btn-restaurant.library span {
+    border-color: var(--gl-library);
+}
 
-    .btn-restaurant.library:hover,
-    .btn-restaurant.library:focus-visible {
-        background: var(--gl-library);
-        color: #ffffff;
-    }
+.btn-restaurant.library:hover,
+.btn-restaurant.library:focus-visible {
+    background: var(--gl-library);
+    color: #ffffff;
+}
 
 @media (max-width: 576px) {
     .home-hero {
@@ -190,17 +190,17 @@ footer {
     padding: clamp(4rem, 9vw, 7rem) 1rem;
 }
 
-    .catering-page .catering-hero h1 {
-        color: var(--gl-offwhite);
-        font-size: clamp(2.5rem, 6vw, 4rem);
-        font-weight: 800;
-        margin: 0.75rem 0 1rem;
-    }
+.catering-page .catering-hero h1 {
+    color: var(--gl-offwhite);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 800;
+    margin: 0.75rem 0 1rem;
+}
 
-    .catering-page .catering-hero p {
-        font-size: 1.15rem;
-        margin-bottom: 2rem;
-    }
+.catering-page .catering-hero p {
+    font-size: 1.15rem;
+    margin-bottom: 2rem;
+}
 
 .catering-page .catering-eyebrow {
     display: inline-block;
@@ -228,14 +228,14 @@ footer {
     border-top: 4px solid var(--gl-brown);
 }
 
-    .catering-page .catering-card h3,
-    .catering-page .catering-form h3 {
-        font-size: 1.35rem;
-    }
+.catering-page .catering-card h3,
+.catering-page .catering-form h3 {
+    font-size: 1.35rem;
+}
 
-    .catering-page .catering-card p {
-        margin-bottom: 0;
-    }
+.catering-page .catering-card p {
+    margin-bottom: 0;
+}
 
 .catering-page .catering-inquiry {
     background-color: var(--gl-offwhite);
@@ -254,11 +254,11 @@ footer {
     padding: 0.75rem;
 }
 
-    .catering-page .form-control:focus,
-    .catering-page .form-select:focus {
-        border-color: var(--gl-brown);
-        box-shadow: 0 0 0 0.2rem rgba(46, 36, 32, 0.15);
-    }
+.catering-page .form-control:focus,
+.catering-page .form-select:focus {
+    border-color: var(--gl-brown);
+    box-shadow: 0 0 0 0.2rem rgba(46, 36, 32, 0.15);
+}
 
 .catering-page .catering-submit {
     background-color: var(--gl-brown);
@@ -268,11 +268,11 @@ footer {
     padding: 0.8rem;
 }
 
-    .catering-page .catering-submit:hover,
-    .catering-page .catering-submit:focus-visible {
-        background-color: #493a32;
-        color: var(--gl-offwhite);
-    }
+.catering-page .catering-submit:hover,
+.catering-page .catering-submit:focus-visible {
+    background-color: #493a32;
+    color: var(--gl-offwhite);
+}
 
 .catering-page .catering-feedback {
     color: var(--gl-brown);
@@ -318,13 +318,17 @@ footer {
 }
 
 
-    .hiring-page-hero h1 {
-        color: var(--gl-offwhite);
-        font-size: clamp(2.5rem, 6vw, 4rem);
-        font-weight: 800;
-        margin: 0.75rem 0 1rem;
-    }
+.hiring-page-hero h1 {
+    color: var(--gl-offwhite);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 800;
+    margin: 0.75rem 0 1rem;
+}
 
+.hiring-page-hero p {
+    font-size: 1.15rem;
+    margin-bottom: 2rem;
+}
     .hiring-page-hero p {
         font-size: 1.15rem;
         margin-bottom: 2rem;
@@ -344,10 +348,10 @@ footer {
     padding-bottom: 5rem;
 }
 
-    .hiring-container h2 {
-        margin-bottom: 1rem;
-        font-weight: 800;
-    }
+.hiring-container h2 {
+    margin-bottom: 1rem;
+    font-weight: 800;
+}
 
 .join-team p {
     max-width: 950px;
@@ -381,10 +385,10 @@ footer {
     background: white;
 }
 
-    .google-form-container iframe {
-        width: 100%;
-        border: none;
-    }
+.google-form-container iframe {
+    width: 100%;
+    border: none;
+}
 
 /* Mobile adjustments */
 @media (max-width: 576px) {
@@ -425,17 +429,17 @@ footer {
 }
 
 
-    .events-hero h1 {
-        color: var(--gl-offwhite);
-        font-size: clamp(2.5rem, 6vw, 4rem);
-        font-weight: 800;
-        margin: 0.75rem 0 1rem;
-    }
+.events-hero h1 {
+    color: var(--gl-offwhite);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 800;
+    margin: 0.75rem 0 1rem;
+}
 
-    .events-hero p {
-        font-size: 1.15rem;
-        margin-bottom: 2rem;
-    }
+.events-hero p {
+    font-size: 1.15rem;
+    margin-bottom: 2rem;
+}
 
 .events-eyebrow {
     display: inline-block;
@@ -465,9 +469,9 @@ footer {
     box-shadow: 0 4px 16px rgba(46, 36, 32, 0.06);
 }
 
-    .event-card h3 {
-        font-size: 1.35rem;
-    }
+.event-card h3 {
+    font-size: 1.35rem;
+}
 
 .event-when {
     display: inline-block;
@@ -600,20 +604,20 @@ footer {
     box-shadow: 0 4px 16px rgba(46, 36, 32, 0.06);
 }
 
-    .library-menu-card h2 {
-        color: var(--gl-library);
-        text-align: center;
-        font-size: 1.5rem;
-        margin-bottom: 1rem;
-    }
+.library-menu-card h2 {
+    color: var(--gl-library);
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
 
-    .library-menu-card img {
-        display: block;
-        width: 100%;
-        height: auto;
-        max-width: 100%;
-        border-radius: 6px;
-    }
+.library-menu-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    border-radius: 6px;
+}
 
 @media (max-width: 767.98px) {
     .library-menu-card {
