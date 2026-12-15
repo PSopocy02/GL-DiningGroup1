@@ -16,11 +16,10 @@ if (cateringForm) {
       "Inquiry preview — not submitted",
       `Name: ${data.get("name")}`,
       `Email: ${data.get("email")}`,
-      `Restaurant: ${data.get("restaurant")}`,
       `Event date: ${data.get("date") || "Not specified"}`,
       `Estimated guests: ${data.get("guests")}`,
       `Event details: ${data.get("message")}`,
-      "Please call your preferred restaurant to discuss your inquiry."
+      "Please call The Library at (405) 366-7465 to discuss your inquiry."
     ].join("\n");
     feedback.hidden = false;
   });
