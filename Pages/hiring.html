@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,7 +11,7 @@
     <!-- Fonts from our style guide -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito+Sans:wght@700;800&display=swap" rel="stylesheet">
 
-    <!-- Our custom styles -->
+    <!-- Our custom styles (must come AFTER Bootstrap) -->
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -23,13 +22,9 @@
             <div class="container">
                 <a class="navbar-brand" href="../index.html">GL</a>
 
-                <!-- Hamburger button -->
-                <button class="navbar-toggler" type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#mainNav"
-                        aria-controls="mainNav"
-                        aria-expanded="false"
-                        aria-label="Toggle navigation">
+                <!-- Hamburger button (shows on phones) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -37,39 +32,20 @@
                     <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
 
                         <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#"
-                               role="button" data-bs-toggle="dropdown"
-                               aria-expanded="false">Menu</a>
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Restaurants</a>
                             <ul class="dropdown-menu">
-                                <li>
-                                    <a class="dropdown-item" href="library.html">The Library</a>
-                                </li>
+                                <li><a class="dropdown-item" href="library.html">The Library</a></li>
                             </ul>
                         </li>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="events.html">Events</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="hiring.html" aria-current="page">Hiring</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="catering.html">Catering</a>
-                        </li>
+                        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link" href="hiring.html" aria-current="page">Hiring</a></li>
+                        <li class="nav-item"><a class="nav-link" href="catering.html">Catering</a></li>
 
                         <li class="nav-item dropdown">
-                            <button class="btn btn-call dropdown-toggle px-4"
-                                    type="button" data-bs-toggle="dropdown"
-                                    aria-expanded="false">
-                                Call
-                            </button>
+                            <button class="btn btn-call dropdown-toggle px-4" type="button" data-bs-toggle="dropdown" aria-expanded="false">Call</button>
                             <ul class="dropdown-menu dropdown-menu-end">
-                                <li>
-                                    <a class="dropdown-item" href="tel:+14053667465">
-                                        The Library &middot; (405) 366-7465
-                                    </a>
-                                </li>
+                                <li><a class="dropdown-item" href="tel:+14053667465">The Library &middot; (405) 366-7465</a></li>
                             </ul>
                         </li>
 
@@ -80,72 +56,75 @@
     </header>
 
     <!-- ===== PAGE CONTENT ===== -->
-    <!-- Hero Section -->
-    <section class="hiring-page-hero text-center">
-        <div class="container">
-            <span class="hiring-eyebrow">THE LIBRARY &middot; HIRING</span>
-            <h1>Join Our Team</h1>
-            <p>Find Your Place at The Library</p>
-                        <a class="btn btn-call px-4 py-3" href="#application">Apply now</a>
+    <main>
+
+        <!-- Hiring hero -->
+        <section class="hiring-page-hero text-center">
+            <div class="container">
+                <span class="hiring-eyebrow">THE LIBRARY &middot; HIRING</span>
+                <h1>Join Our Team</h1>
+                <p>Find Your Place at The Library</p>
+                <a class="btn btn-call px-4 py-3" href="#application">Apply now</a>
+            </div>
+        </section>
+
+        <div class="container hiring-container">
+
+            <!-- About working here -->
+            <section class="join-team mb-5" aria-labelledby="why-heading">
+                <h2 id="why-heading">Why work at The Library</h2>
+                <p>
+                    The Library, part of GL Dining, is looking for great
+                    teammates who care about our guests and each other.
+                    Regulars and staff know each other, and the environment
+                    is personal and friendly.
+                </p>
+            </section>
+
+            <!-- Open positions -->
+            <section class="open-positions mb-5" aria-labelledby="positions-heading">
+                <h2 id="positions-heading">Open Positions</h2>
+                <p class="section-note">
+                    Currently hiring for the following positions. Select one to go to the application.
+                </p>
+
+                <div class="row g-3">
+
+                    <div class="col-6 col-lg-3">
+                        <a class="position-card text-decoration-none" href="#application">Server</a>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <a class="position-card text-decoration-none" href="#application">Host</a>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <a class="position-card text-decoration-none" href="#application">Bartender</a>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <a class="position-card text-decoration-none" href="#application">Kitchen Staff</a>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Application form -->
+            <section class="application-section" id="application" aria-labelledby="application-heading">
+                <h2 id="application-heading">Application</h2>
+
+                <div class="google-form-container">
+                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSftt4VuysLdJzlDi_AArQ7F4tZwmReOpfeK04I9n3ROzo3GEw/viewform?embedded=true"
+                            title="The Library job application form"
+                            width="100%"
+                            height="3420"
+                            loading="lazy">
+                        Loading&hellip;
+                    </iframe>
+                </div>
+            </section>
+
         </div>
-    </section>
-
-    <main class="container hiring-container">
-
-        <!-- Join Our Team -->
-        <section class="join-team mb-5">
-            <h2>Join Our Team</h2>
-            <p>
-                The Library, part of GL Dining, is looking for great
-                teammates who care about our guests and each other.
-                Regulars and staff know each other, and the environment
-                is personal and friendly.
-            </p>
-        </section>
-
-        <!-- Open Positions -->
-        <section class="open-positions mb-5">
-            <h2>Open Positions</h2>
-            <p class="section-note">
-                Currently hiring for the following positions.
-            </p>
-
-            <div class="row g-3">
-
-                <div class="col-6 col-lg-3">
-                    <div class="position-card">Server</div>
-                </div>
-
-                <div class="col-6 col-lg-3">
-                    <div class="position-card">Host</div>
-                </div>
-
-                <div class="col-6 col-lg-3">
-                    <div class="position-card">Bartender</div>
-                </div>
-
-                <div class="col-6 col-lg-3">
-                    <div class="position-card">Kitchen Staff</div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Application Form -->
-        <section class="application-section" id="application">
-            <h2>Application</h2>
-
-            <div class="google-form-container">
-                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSftt4VuysLdJzlDi_AArQ7F4tZwmReOpfeK04I9n3ROzo3GEw/viewform?embedded=true"
-                        width="100%"
-                        height="3420"
-                        frameborder="0"
-                        marginheight="0"
-                        marginwidth="0">
-                    Loading…
-                </iframe>
-            </div>
-        </section>
 
     </main>
 
@@ -156,9 +135,7 @@
 
                 <div class="col-12 col-md-6">
                     <h3>GL Dining</h3>
-                    <p>
-                        Locally owned neighborhood restaurants in Norman, Oklahoma.
-                    </p>
+                    <p>Locally owned neighborhood restaurants in Norman, Oklahoma.</p>
                 </div>
 
                 <div class="col-12 col-md-6">
@@ -178,9 +155,7 @@
                         $2 off all drafts
                     </p>
 
-                    <p>
-                        <a href="tel:+14053667465">(405) 366-7465</a>
-                    </p>
+                    <p><a href="tel:+14053667465">(405) 366-7465</a></p>
                 </div>
 
             </div>
@@ -192,11 +167,9 @@
         </div>
     </footer>
 
-    <!-- Bootstrap JS -->
+    <!-- Bootstrap JS (makes the hamburger and dropdowns work) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="../script.js"></script>
 
 </body>
 </html>
-
-

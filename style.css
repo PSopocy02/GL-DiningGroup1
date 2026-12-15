@@ -132,11 +132,14 @@ footer a {
     margin-bottom: 0.5rem;
 }
 
-.home-hero p {
-    color: #ffffff;
-    font-size: 1.15rem;
-    margin-bottom: 2rem;
-}
+    .home-hero p {
+        color: #ffffff;
+        font-size: 1rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        margin-bottom: 1.25rem;
+    }
 
 /* The Library restaurant button */
 .btn-restaurant {
