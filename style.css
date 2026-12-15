@@ -1,14 +1,18 @@
-﻿
-/* GL Dining - custom styles (on top of Bootstrap)
+﻿/* GL Dining - custom styles (on top of Bootstrap)
    Colors and fonts come from our Figma style guide*/
 
 /* 1. DESIGN SYSTEM */
 :root {
-    --gl-brown: #2E2420; /* headings, nav, footer */
-    --gl-cream: #FBF6EE; /* page background */
-    --gl-offwhite: #FFFDFA; /* forms and content sections */
-    --gl-gray: #666666; /* body text */
-    --gl-library: #5F0519; /* The Library accent */
+    --gl-brown: #2E2420;
+    /* headings, nav, footer */
+    --gl-cream: #FBF6EE;
+    /* page background */
+    --gl-offwhite: #FFFDFA;
+    /* forms and content sections */
+    --gl-gray: #666666;
+    /* body text */
+    --gl-library: #5F0519;
+    /* The Library accent */
 }
 
 /* 2. PAGE / BODY */
@@ -25,7 +29,9 @@ main {
     flex: 1;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-family: "Nunito Sans", Arial, sans-serif;
     font-weight: 700;
     color: var(--gl-brown);
@@ -165,7 +171,11 @@ footer {
 
 @media (max-width: 576px) {
     .home-hero {
-        min-height: 520px;
+        min-height: 0;
+        padding-top: calc(52.5vw + 1.5rem);
+        background-size: 100% auto;
+        background-position: top center;
+        background-repeat: no-repeat;
     }
 
     .btn-restaurant {
@@ -317,7 +327,7 @@ footer {
 
     .hiring-page-hero p {
         font-size: 1.15rem;
-        margin-bottom: 0;
+        margin-bottom: 2rem;
     }
 
 .hiring-eyebrow {
@@ -478,29 +488,100 @@ footer {
     }
 }
 
-/* ===== 10. THE LIBRARY HERO ===== */
+/* ===== 10. THE LIBRARY HERO CAROUSEL ===== */
+/* Replaces the old single-image library hero. Works with the
+   #libraryCarousel markup (3 slides + text overlay) on library.html */
 .library-hero {
-    min-height: 640px;
-    background-color: var(--gl-library);
-    background-image: url("Media/Hero/library_hero.png");
-    background-size: cover;
-    background-position: center;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background-color: var(--gl-brown);
 }
 
-@media (max-width: 576px) {
-    .library-hero {
-        min-height: 480px;
+    .library-hero .carousel {
+        position: relative;
     }
+
+    .library-hero .carousel-item {
+        height: 650px;
+        background-color: var(--gl-brown);
+    }
+
+        .library-hero .carousel-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Dark overlay so the text stays readable */
+        .library-hero .carousel-item::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            pointer-events: none;
+        }
+
+    /* Arrows and dots sit above the text layer so they stay clickable */
+    .library-hero .carousel-control-prev,
+    .library-hero .carousel-control-next,
+    .library-hero .carousel-indicators {
+        z-index: 5;
+    }
+
+/* Centered text over the carousel.
+   pointer-events: none lets clicks pass through to the arrows and dots;
+   the button inside turns clicks back on. */
+.library-hero-content {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1.25rem;
+    color: #ffffff;
+    pointer-events: none;
 }
 
+    .library-hero-content .btn {
+        pointer-events: auto;
+    }
 
-.library-hero {
-    min-height: 640px;
-    background-color: var(--gl-library);
-    background-image: url("Media/Hero/library_hero.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+/* Same size as the hero buttons on the other pages (Bootstrap px-4 py-3) */
+.library-hero-button {
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+}
+
+.library-hero-content .library-eyebrow {
+    display: inline-block;
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    margin-bottom: 0.75rem;
+}
+
+.library-hero-content h1 {
+    color: #ffffff;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 800;
+    margin: 0.75rem 0 1rem;
+}
+
+.library-hero-content p {
+    color: #ffffff;
+    font-size: 1.15rem;
+    margin-bottom: 2rem;
+}
+
+@media (max-width: 767px) {
+    .library-hero .carousel-item {
+        height: 420px;
+    }
 }
 
 
@@ -538,4 +619,85 @@ footer {
     .library-menu-card {
         padding: 0.9rem;
     }
+}
+
+/* Library Buttons Styling*/
+/* MENU AND LOCATION BUTTONS
+   Matches the site's button style (same as the catering submit button):
+   brown fill, off-white text, 8px radius, semi-bold */
+
+.library-menu-button {
+    background-color: var(--gl-brown);
+    color: var(--gl-offwhite);
+    border: 1px solid var(--gl-brown);
+    border-radius: 8px;
+    padding: 0.8rem 1rem;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+    .library-menu-button:hover,
+    .library-menu-button:focus-visible {
+        background-color: #493a32;
+        border-color: #493a32;
+        color: var(--gl-offwhite);
+    }
+
+    .library-menu-button:focus-visible {
+        box-shadow: 0 0 0 0.2rem rgba(46, 36, 32, 0.15);
+    }
+
+
+
+/* Google Map Library Styling */
+
+.library-map {
+    height: 285px;
+    width: 100%;
+    border: 1px solid #dedede;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+    .library-map iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+/* The Library LOCATION CARD */
+
+.library-location-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.library-phone {
+    margin-top: 12px;
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.library-hero-content p {
+    font-size: 18px;
+}
+
+.library-intro {
+    padding-top: 30px;
+}
+
+.library-section {
+    padding-top: 25px;
+    padding-bottom: 30px;
+}
+
+.library-map {
+    height: 260px;
+}
+
+.library-menu-card,
+.library-location-card {
+    padding: 18px;
 }
